@@ -1,0 +1,178 @@
+{
+  "events": [
+    {
+      "id": "us7000m4wl",
+      "magnitude": 7.5,
+      "place": "18 km SW of Suzu, Japan",
+      "time": "2024-01-01T07:10:09Z",
+      "longitude": 136.85,
+      "latitude": 37.29,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m4wl",
+      "felt": 2816,
+      "tsunami": 1,
+      "alert": "red"
+    },
+    {
+      "id": "us6000jllz",
+      "magnitude": 7.8,
+      "place": "26 km E of Nurdagi, Turkey",
+      "time": "2023-02-06T01:17:34Z",
+      "longitude": 37.17,
+      "latitude": 37.22,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz",
+      "felt": 121714,
+      "tsunami": 0,
+      "alert": "red"
+    },
+    {
+      "id": "us7000kufc",
+      "magnitude": 6.8,
+      "place": "55 km WSW of Oukamedene, Morocco",
+      "time": "2023-09-08T22:11:01Z",
+      "longitude": -8.39,
+      "latitude": 31.06,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000kufc",
+      "felt": 20458,
+      "tsunami": 0,
+      "alert": "red"
+    },
+    {
+      "id": "us7000m9g4",
+      "magnitude": 7.4,
+      "place": "18 km SSW of Hualien City, Taiwan",
+      "time": "2024-04-02T23:58:11Z",
+      "longitude": 121.56,
+      "latitude": 23.82,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9g4",
+      "felt": 5892,
+      "tsunami": 1,
+      "alert": "orange"
+    },
+    {
+      "id": "us7000l22s",
+      "magnitude": 6.3,
+      "place": "40 km NNW of Herat, Afghanistan",
+      "time": "2023-10-07T03:12:44Z",
+      "longitude": 62.05,
+      "latitude": 34.60,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000l22s",
+      "felt": 1094,
+      "tsunami": 0,
+      "alert": "orange"
+    },
+    {
+      "id": "us7000m8qk",
+      "magnitude": 4.8,
+      "place": "6 km N of Whitehouse Station, New Jersey",
+      "time": "2024-04-05T14:23:19Z",
+      "longitude": -74.79,
+      "latitude": 40.69,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m8qk",
+      "felt": 182408,
+      "tsunami": 0,
+      "alert": "green"
+    },
+    {
+      "id": "us7000m3xp",
+      "magnitude": 5.5,
+      "place": "12 km SSE of Petatlan, Mexico",
+      "time": "2024-03-15T09:45:33Z",
+      "longitude": -101.22,
+      "latitude": 17.45,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m3xp",
+      "felt": 342,
+      "tsunami": 0,
+      "alert": "green"
+    },
+    {
+      "id": "us7000m1rn",
+      "magnitude": 6.1,
+      "place": "20 km S of Davao, Philippines",
+      "time": "2024-02-02T18:06:52Z",
+      "longitude": 125.61,
+      "latitude": 6.91,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m1rn",
+      "felt": 614,
+      "tsunami": 0,
+      "alert": "yellow"
+    },
+    {
+      "id": "us6000nh8p",
+      "magnitude": 4.2,
+      "place": "10 km NE of Ridgecrest, California",
+      "time": "2024-01-29T11:52:07Z",
+      "longitude": -117.59,
+      "latitude": 35.67,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000nh8p",
+      "felt": 85,
+      "tsunami": 0,
+      "alert": "green"
+    },
+    {
+      "id": "us7000m2fw",
+      "magnitude": 5.8,
+      "place": "95 km NNW of Lae, Papua New Guinea",
+      "time": "2024-03-20T04:38:21Z",
+      "longitude": 146.72,
+      "latitude": -5.78,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m2fw",
+      "felt": null,
+      "tsunami": 0,
+      "alert": null
+    },
+    {
+      "id": "ak024bexz7n5",
+      "magnitude": 3.7,
+      "place": "45 km N of Anchorage, Alaska",
+      "time": "2024-02-15T20:11:45Z",
+      "longitude": -149.90,
+      "latitude": 61.62,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ak024bexz7n5",
+      "felt": 12,
+      "tsunami": 0,
+      "alert": null
+    },
+    {
+      "id": "us7000m0qr",
+      "magnitude": 6.4,
+      "place": "South of the Tonga Islands",
+      "time": "2024-01-18T15:22:58Z",
+      "longitude": -175.82,
+      "latitude": -23.94,
+      "detail_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m0qr",
+      "felt": null,
+      "tsunami": 0,
+      "alert": "green"
+    }
+  ],
+  "visits": [
+    {
+      "id": 1,
+      "event_id": "us7000m4wl",
+      "date": "2024-02-10",
+      "notes": "Five weeks post-quake. Suzu harbor area still largely impassable. Spoke with local geologists about liquefaction patterns along the coast. Aftershocks still frequent — felt two during the visit.",
+      "transport": "train"
+    },
+    {
+      "id": 2,
+      "event_id": "us6000jllz",
+      "date": "2023-04-18",
+      "notes": "Devastating scope of damage across Hatay province. Multi-story buildings pancaked. Recovery effort enormous. Local university geology department shared seismograph recordings from the mainshock.",
+      "transport": "plane"
+    },
+    {
+      "id": 3,
+      "event_id": "us7000m8qk",
+      "date": "2024-04-06",
+      "notes": "Arrived the next day. Virtually no structural damage — this was notable because of HOW MANY people felt it across the northeast, not the magnitude itself. Perfect example of how geology affects felt intensity.",
+      "transport": "car"
+    },
+    {
+      "id": 4,
+      "event_id": "us7000m9g4",
+      "date": "2024-05-01",
+      "notes": "Hualien city showed significant damage to older buildings. The tilted residential tower near the train station is striking. Taiwan's building codes clearly saved lives — newer structures held up remarkably well.",
+      "transport": "plane"
+    }
+  ]
+}
